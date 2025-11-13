@@ -15,7 +15,8 @@ spec:
         app: node1
     spec:
       containers:
-      - name: nodehello
-        image: amulya2503/node1
-        ports:
-        - containerPort: 80
+        - name: nodehello
+          image: amulya2503/node1
+          ports:
+            - containerPort: 80  
+
